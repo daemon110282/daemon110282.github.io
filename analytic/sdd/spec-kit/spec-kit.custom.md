@@ -5,6 +5,7 @@
 	- [Project-local overrides and resolution](#project-local-overrides-and-resolution)
 	- [Extension](#extension)
 		- [speckit-grill-me - grilling в формате Spec Kit](#speckit-grill-me---grilling-в-формате-spec-kit)
+		- [spec-kit-design-system](#spec-kit-design-system)
 	- [Preset](#preset)
 		- [test-first-governance - BDD, ATDD, TDD, Traceability US-FR-TC, Quality Gate](#test-first-governance---bdd-atdd-tdd-traceability-us-fr-tc-quality-gate)
 	- [Workflow](#workflow)
@@ -47,6 +48,12 @@ TODO:
 ### speckit-grill-me - grilling в формате Spec Kit
 
 [speckit-grill-me](https://github.com/yoshi1220/speckit-grill-me/blob/main/spec-kit-extension/README.md)
+
+### spec-kit-design-system
+
+[spec-kit-design-system](https://github.com/artursopelnik/spec-kit-design-system) — расширение Spec Kit, которое привязывает __требования к интерфейсу__ к действующей __дизайн-системе__.
+
+[ ] Нужно разбираться с концепцией дизайн системы. Тест не удачный
 
 ## Preset
 

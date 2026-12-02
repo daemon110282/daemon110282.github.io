@@ -7,6 +7,8 @@
     - [Цели](#цели)
       - [Карта влияния Impact Mapping](#карта-влияния-impact-mapping)
   - [Оценка качества требований](#оценка-качества-требований)
+    - [INVEST](#invest)
+    - [SMART](#smart)
 
 ## Зачем
 
@@ -36,7 +38,8 @@
 ## Виды артефактов
 
 - [Бизнес процесс](bp.md)
-- [User Story](user.story.md), User Story Map, [Event Storming](../sa/event.storming.md)
+- [Event Storming](./event.storming.md)
+- [User Story](user.story.md), User Story Map
 - [Use Case](../sa/use.case.md)
 
 ### Цели
@@ -66,16 +69,21 @@
 
 ## Оценка качества требований
 
-- [INVEST](https://habr.com/ru/post/577420/) - критерии хорошей US
-  - I — Independent — Независимый
-  - N — Negotiable — Обсуждаемый
-  - V — Valuable — Ценный
-  - E — Estimable — Оцениваемый
-  - S — Small — Компактный
-  - T — Testable — Тестируемый
-- SMART
-  - Specific - Конкретное, однозначность
-  - Measurable - Измеримое
-  - Attainable - Достижимое
-  - Relevant - Актуальное
-  - Time bound - Ограничение по времени
+### INVEST
+
+[INVEST](https://habr.com/ru/post/577420/)
+
+- I — Independent — Независимый
+- N — Negotiable — Обсуждаемый
+- V — Valuable — Ценный
+- E — Estimable — Оцениваемый
+- S — Small — Компактный
+- T — Testable — Тестируемый
+
+### SMART
+
+- Specific - Конкретное, однозначность
+- Measurable - Измеримое
+- Attainable - Достижимое
+- Relevant - Актуальное
+- Time bound - Ограничение по времени

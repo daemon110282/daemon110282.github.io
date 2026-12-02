@@ -15,7 +15,8 @@
 	- [Открытые вопросы](#открытые-вопросы)
 	- [BR Бизнес требования](#br-бизнес-требования)
 		- [US User story](#us-user-story)
-		- [AC Acceptance Criteria Критерии приемки](#ac-acceptance-criteria-критерии-приемки)
+			- [AC Acceptance Criteria Критерии приемки](#ac-acceptance-criteria-критерии-приемки)
+		- [User story map](#user-story-map)
 		- [BP БП](#bp-бп)
 		- [Продуктовые метрики](#продуктовые-метрики)
 		- [Design Дизайн экранных форм](#design-дизайн-экранных-форм)
@@ -77,9 +78,11 @@
 
 <Роль> [должен иметь возможность](../ba/user.story.md) <возможность> в <показатель производительности> с <момент отсчета> в <условия эксплуатации>, чтобы <ценность>
 
-### AC Acceptance Criteria Критерии приемки
+#### AC Acceptance Criteria Критерии приемки
 
 [Критерии приемки](../ba/user.story.md#acceptance-criteria)
+
+### User story map
 
 ### BP БП
 

@@ -23,7 +23,7 @@
       1. [Customer Journey Map](./ba/cjm.md) (CJM)
    2. [US](ba/user.story.md)
       1. [User Story Map](ba/user.story.md#user-story-map)
-      2. [Event Storming](./sa/event.storming.md)
+      2. [Event Storming](./ba/event.storming.md)
    3. [БП](ba/bp.md)
 3. FT [Функциональные требования](sa/analytica.ft.md)
    1. [UC](sa/use.case.md)

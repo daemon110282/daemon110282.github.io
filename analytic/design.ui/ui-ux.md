@@ -1,11 +1,14 @@
-# UX User Experience
+# UI-UX
 
-- [UX User Experience](#ux-user-experience)
+- [UI-UX](#ui-ux)
   - [Зачем](#зачем)
   - [TODO](#todo)
-  - [Дизайн система](#дизайн-система)
-  - [UI Kit](#ui-kit)
-  - [Reference](#reference)
+  - [Процесс](#процесс)
+    - [Reference](#reference)
+    - [Prototype](#prototype)
+    - [Дизайн система](#дизайн-система)
+      - [Структура](#структура)
+    - [UI Kit](#ui-kit)
   - [Технологии](#технологии)
 
 ## Зачем
@@ -36,7 +39,19 @@
   - инструмент для автоматического преобразования компонентов дизайн-системы из Figma в структурированные, машиночитаемые спецификации.
   - Наибольшую ценность __Spectacular__ представляет при разработке требований к пользовательским интерфейсам.
 
-## Дизайн система
+## Процесс
+
+### Reference
+
+- [ ] [dribbble.com](https://dribbble.com/)
+- [ ] [craftwork.design](https://craftwork.design/inspiration/websites)
+- [ ] [mobbin](https://mobbin.com/)
+
+### Prototype
+
+AI использовать для [HTML прототипов](ui-ux.ai.md#prototype)
+
+### Дизайн система
 
 __Дизайн система__ - это набор готовых элементов, стандартов, инструментов и процессов, которые:
 
@@ -45,6 +60,17 @@ __Дизайн система__ - это набор готовых элемен�
 - создают консистентный пользовательский опыт цифровых продуктов
 - задают высокую планку дизайна и разработки интерфейсов
 
+#### Структура
+
+| Уровень | Название     | Что входит                                      |
+| :------ | ------------ | ----------------------------------------------- |
+| L1      | Foundations  | Цвета, типографика, отступы, сетка, breakpoints |
+| L2      | Components   | Button, Select, Dialog, TextField, Chip         |
+| L3      | Compositions | Task Board, Status Change Dialog, Filter Panel  |
+| L4      | Patterns     | Confirmation, Validation, Error Recovery        |
+| L5      | Templates    | Dashboard, List View, Detail View, Workspace    |
+| L6      | Screens      | Конкретные экраны приложения                    |
+
 Примеры:
 
 - Paradigm
@@ -52,7 +78,7 @@ __Дизайн система__ - это набор готовых элемен�
 - [РосТелеком](https://design.rt.ru/preview)
 - [Контур](https://guides.kontur.ru/)
 
-## UI Kit
+### UI Kit
 
 Используется только на этапе реализации интерфейса.
 
@@ -80,12 +106,6 @@ __Дизайн система__ - это набор готовых элемен�
 - [Газпром](https://consta.design/)
 - [Госуслуги](https://guides.gosuslugi.ru/)
 - [Тинькофф](https://www.figma.com/community/file/1220308188005380608)
-
-## Reference
-
-- [ ] [dribbble.com](https://dribbble.com/)
-- [ ] [craftwork.design](https://craftwork.design/inspiration/websites)
-- [ ] [mobbin](https://mobbin.com/)
 
 ## Технологии
 

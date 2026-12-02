@@ -31,6 +31,7 @@
 ## Процесс
 
 - [Мануал](https://github.github.com/spec-kit/quickstart.html)
+  - [Install specify](https://github.github.com/spec-kit/quickstart.html#install-specify)
 - [Синтаксис команд](https://github.github.com/spec-kit/reference/agentic-sdd.html)
 - [Flow](https://www.youtube.com/watch?v=rCdqRETmYFw):
 

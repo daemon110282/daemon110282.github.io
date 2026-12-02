@@ -12,8 +12,6 @@
   - [DEV Разработка](#dev-разработка)
   - [ОПЭ](#опэ)
 
-![ФТ-НФТ](../../img/ba/ft-nft.jpg)
-
 ## PP Предпроектная подготовка
 
 Шаблон [BDR](../../analytic/template/brd.md):
@@ -37,8 +35,8 @@
 
 - Проблемная (предметная) область (domain)
   - [Customer Journey Map](../../analytic/ba/cjm.md) (CJM)
-- Бизнес правила
 - Бизнес требования пользователей для достижения БЦ в контексте БП - __ЧТО надо бизнесу__
+- Бизнес правила
 - Ограничения, Допущения
   - Границы проекта (scope)\системы\решения (что включаем в автоматизацию на текущем этапе)
     - Приоритеты определены по [MoSCoW](../../analytic/moscow.md)
@@ -48,13 +46,13 @@
 
 Шаблон [SRS](../../analytic/template/srs.md):
 
+- [Event Storming](../../analytic/ba/event.storming.md)
 - [Бизнес процессы (БП)](../../analytic/ba/bp.md) AS-IS, TO-BE
 - Детальные бизнес требования:
-  - [Event Storming](../../analytic/sa/event.storming.md)
   - User Story [US](../../analytic/ba/user.story.md)
     - [Критерии приемки](../../analytic/ba/user.story.md#acceptance-criteria)
-    - Требования к [запуску](../../analytic/ba/user.story.md#definition-of-done) (DoD)
   - [User Stoty Map](../../analytic/ba/user.story.md#user-story-map)
+  - Требования к [запуску](../../analytic/ba/user.story.md#definition-of-done) (DoD)
   - UC [use-case](../../analytic/sa/use.case.md), клик-событие, акторы
   
 ### AN Нормативная документация
@@ -85,6 +83,8 @@
 - Детальное описание в ТД [SRS](#srs-технический-дизайн-тд)
 
 ## NFR Нефункциональные требования (НФТ)
+
+![ФТ-НФТ](../../img/ba/ft-nft.jpg)
 
 По архитектурным [атрибутам качества](../../arch/ability/arch.ability.md):
 

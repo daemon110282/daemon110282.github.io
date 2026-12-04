@@ -28,6 +28,7 @@
       - [Пример](https://github.com/team7katas/sysopsquad) The Sysops Squad Architectural Kata
     - [Ice Panel](https://icepanel.io/)
     - [Structurizr](https://structurizr.com/)
+    - [ARIC] commercial
 - Software Catalog
   - [Backstage](../../technology/backstage.md)
 

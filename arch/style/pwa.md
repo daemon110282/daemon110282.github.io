@@ -2,8 +2,9 @@
 
 ## Зачем
 
-- [PWA](https://webcase.com.ua/blog/razrabotka-odnostranichnyh-prilozhenij-spa-webcase/#f5)
-- Под разные платформы мобил, ПК из браузера
+[PWA](https://webcase.com.ua/blog/razrabotka-odnostranichnyh-prilozhenij-spa-webcase/#f5)
+
+- Под разные платформы: мобильные, ПК из браузера
 - Примеры: pinterest
 
 ![Alt text](../../img/arch/spa/spa.vs.pwa.jpg)
@@ -19,3 +20,6 @@
 ## Технологии
 
 - Chrome и Opera начали поддержку прогрессивных Web Apps. Firefox и Microsoft взяли на себя обязательство по поддержке
+- [Ionic](../../technology/mobile/ionic.md)
+- [Vue JS](../../technology/framework/web/vuejs.md)
+- [React](../../technology/framework/web/react.md)

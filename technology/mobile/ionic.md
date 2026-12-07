@@ -8,3 +8,4 @@
   - React
 - Compositor нативные функции на разные платформы
   - migrate from Cordova
+- PWA

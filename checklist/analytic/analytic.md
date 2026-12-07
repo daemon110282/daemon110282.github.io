@@ -31,7 +31,7 @@
 
 ## BT Бизнес-требования (БТ)
 
-Шаблон [BDR](../../analytic/template/brd.md):
+Шаблон [BRD](../../analytic/template/brd.md):
 
 - Проблемная (предметная) область (domain)
   - [Customer Journey Map](../../analytic/ba/cjm.md) (CJM)

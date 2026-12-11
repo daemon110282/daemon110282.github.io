@@ -31,3 +31,8 @@
   - timeout, deadlines
   - [ограничение нагрузки](../pattern/performance/rate.limit.md) (Rate Limit)
   - [выключатель запросов](../pattern/system.design/fault.tolerance/pattern.failure.md#автоматы-замыкания-circuit-breakers) (Circuit Breaker)
+
+## Метрики
+
+- RPO (Recovery Point Objective) - это показатель точки восстановления, который определяет __какой объем данных можно потерять__, например, восстанавливаясь из бэкапа
+- RTO (Recovery Time Objective) - определяет сколько потребуется __времени на восстановление работоспособности__ сервисов, что зачастую определяется в большей степени скоростью восстановления данных, что нужны для работы приложений

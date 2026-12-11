@@ -55,8 +55,8 @@ Trace
 
 ## TODO
 
-- RTO
-- RPO
+- RTO - [Recovery Time Objective](../../arch/ability/availability.md#метрики)
+- RPO - [Recovery Point Objective](../../arch/ability/reliability.md#метрики)
 - Техокно
 - MAU DAU
 - Глубина хранения

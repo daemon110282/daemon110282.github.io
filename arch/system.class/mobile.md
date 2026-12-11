@@ -6,6 +6,9 @@
 	- [Паттерны](#паттерны)
 		- [IOS](#ios)
 	- [Технологии](#технологии)
+		- [Native](#native)
+		- [PWA](#pwa)
+		- [Cross Platform](#cross-platform)
 		- [Deeplink](#deeplink)
 	- [TODO](#todo)
 
@@ -36,17 +39,25 @@
 
 [Тренды Google](https://trends.google.ru/trends/explore?q=flutter,xamarin,cordova,kotlin,react%20native)
 
-- Native
-  - IOS (Swift или Objective-C)
-  - Android (Kotlin, Java)
-- [PWA](../style/pwa.md)
-	- [Ionic](../../technology/mobile/ionic.md)
-	- [Vue JS](../../technology/framework/web/vuejs.md)
-- Cross Platform
-	- [Flutter](../../technology/mobile/flutter.md)
-	- [Ionic](../../technology/mobile/ionic.md)
-	- [React Native](../../technology/mobile/react.native.md)
-	- [Kotlin multiplatform](../../technology/mobile/kotlin.md)
+### Native
+
+- IOS (Swift или Objective-C)
+- Android (Kotlin, Java)
+
+### PWA
+
+[PWA](../style/pwa.md)
+
+- [Ionic](../../technology/mobile/ionic.md)
+- [Vue JS](../../technology/framework/web/vuejs.md)
+- [React](../../technology/framework/web/react.md)
+
+### Cross Platform
+
+- [Flutter](../../technology/mobile/flutter.md)
+- [Ionic](../../technology/mobile/ionic.md)
+- [React Native](../../technology/mobile/react.native.md)
+- [Kotlin multiplatform](../../technology/mobile/kotlin.md)
 
 ### Deeplink
 

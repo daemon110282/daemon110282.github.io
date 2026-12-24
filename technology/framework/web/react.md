@@ -6,11 +6,18 @@
   - [Паттерны](#паттерны)
     - [Динамическая валидация Dynamic Validation](#динамическая-валидация-dynamic-validation)
     - [Динамическая форма Dynamic Forms](#динамическая-форма-dynamic-forms)
+    - [Микрофронтенды Module Federation](#микрофронтенды-module-federation)
 
 ## Зачем
 
 - frontend веб-фреймворк
 - [vs React Native](../../mobile/react.native.md#vs-react)
+
+Инструменты подготовки frontend-приложения к запуску в браузере:
+
+- [webpack](webpack.md)
+- Vite
+- Rspack
 
 ## Плюсы-минусы
 
@@ -55,3 +62,7 @@
 - [варианты](https://questu.ru/articles/332266/)
   - jsonforms.io
   - [react-schema-form](https://github.com/networknt/react-schema-form)
+
+### Микрофронтенды Module Federation
+
+[Module Federation](webpack.md#module-federation) Webpack
